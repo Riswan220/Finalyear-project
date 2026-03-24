@@ -1,0 +1,5 @@
+flask
+opencv-python
+sounddevice
+numpy
+reportlab
